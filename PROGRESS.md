@@ -12,7 +12,7 @@
 | Osoba | Zakres | Etapy ukończone |
 |-------|--------|-----------------|
 | O1 | Fundament, dokumenty, widoki Baza/Dokument | 1 / 7 |
-| O2 | Wyszukiwanie i porównanie rankingów | 5 / 7 |
+| O2 | Wyszukiwanie i porównanie rankingów | 6 / 7 |
 | O3 | NER, encje, statystyki | 0 / 6 |
 | Wszyscy | Integracja, raport | 0 / 2 |
 
@@ -47,7 +47,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | [S3](docs/tasks/S3.md) | Wyszukiwanie TF-IDF (cosine) | ✅ DONE | 6/6 | !S1 | 2026-12-30 |
 | [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | ✅ DONE | 7/7 | !P0 | 2026-12-30 |
 | [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ✅ DONE | 6/6 | !P0, ~S2, ~S3, ~S4 | 2026-12-30 |
-| [S6](docs/tasks/S6.md) | Widok „Wyszukiwarka” (obok siebie, filtr encji) | ⬜ TODO | 0/8 | !S5, ~N2 | |
+| [S6](docs/tasks/S6.md) | Widok „Wyszukiwarka” (obok siebie, filtr encji) | ✅ DONE | 8/8 | !S5, ~N2 | 2026-12-30 |
 | [S7](docs/tasks/S7.md) | (opcjonalnie) Ewaluacja: zapytania testowe, P@k, nDCG | ⬜ TODO | 0/4 | ~S2, ~S3, ~S4 | |
 
 ## O3 – NER i statystyki (właściciel: O3)
@@ -74,7 +74,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 
 | Data | Od | Do | Prośba | Status |
 |------|----|----|--------|--------|
-| | | | | |
+| 2026-12-30 | O2 | O3 | N4: przy „Szukaj w tych dokumentach” wywołaj `edt.ui.search_view.open_search_for_entity(key, label)` z wybraną encją. | otwarta |
 
 ## Dziennik decyzji i zmian kontraktów
 
@@ -85,3 +85,4 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | 2026-11-04 | O1 | Kontrakty P0: `edt/models.py`, `edt/interfaces.py`, `edt/services.py` (fabryki per osoba), `edt/ui/nav.py`. Od teraz tylko zmiany wstecznie zgodne. |
 | 2026-11-04 | O1 | Git: branche `dev/o1..o3`, merge do `main` po ukończeniu etapu, bez obowiązkowego review. |
 | 2026-12-30 | O2 | [S4] Wspólne testy bez znacznika `slow` używają lokalnego enkodera testowego i cache w katalogu tymczasowym. Testy `slow` sprawdzają faktyczny model. |
+| 2026-12-30 | O2 | [S6] Punkt wejścia z N4 to `open_search_for_entity(key, label)` w `edt.ui.search_view`. Funkcja przesyła wybór przez `edt_search_incoming_entity` i przełącza stronę. S6 przekazuje do szczegółów dokumentu formy powierzchniowe. |
