@@ -45,7 +45,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | [S1](docs/tasks/S1.md) | Analizator tekstu do wyszukiwania (lematyzacja pl/en, stop-słowa) | ✅ DONE | 5/5 | !P0 | 2026-12-30 |
 | [S2](docs/tasks/S2.md) | Wyszukiwanie słowami kluczowymi (frazy, AND/OR, BM25) | ✅ DONE | 7/7 | !S1 | 2026-12-30 |
 | [S3](docs/tasks/S3.md) | Wyszukiwanie TF-IDF (cosine) | ✅ DONE | 6/6 | !S1 | 2026-12-30 |
-| [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | ⬜ TODO | 0/7 | !P0 | |
+| [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | 🟦 IN_PROGRESS | 0/7 | !P0 | |
 | [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ⬜ TODO | 0/6 | !P0, ~S2, ~S3, ~S4 | |
 | [S6](docs/tasks/S6.md) | Widok „Wyszukiwarka” (obok siebie, filtr encji) | ⬜ TODO | 0/8 | !S5, ~N2 | |
 | [S7](docs/tasks/S7.md) | (opcjonalnie) Ewaluacja: zapytania testowe, P@k, nDCG | ⬜ TODO | 0/4 | ~S2, ~S3, ~S4 | |
@@ -84,3 +84,4 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | 2026-11-04 | O1 | Języki dokumentów: PL + EN. Model semantyczny: `paraphrase-multilingual-MiniLM-L12-v2`. NER: `pl_core_news_md` / `en_core_web_md`, wybór po `Document.language`. |
 | 2026-11-04 | O1 | Kontrakty P0: `edt/models.py`, `edt/interfaces.py`, `edt/services.py` (fabryki per osoba), `edt/ui/nav.py`. Od teraz tylko zmiany wstecznie zgodne. |
 | 2026-11-04 | O1 | Git: branche `dev/o1..o3`, merge do `main` po ukończeniu etapu, bez obowiązkowego review. |
+| 2026-12-30 | O2 | [S4] Wspólne testy bez znacznika `slow` używają lokalnego enkodera testowego i cache w katalogu tymczasowym. Testy `slow` sprawdzają faktyczny model. |
