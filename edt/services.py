@@ -37,10 +37,11 @@ def _make_engines() -> dict[str, SearchEngine]:  # O2
     # Kolejność w słowniku odpowiada kolejności kolumn w GUI.
     from edt.search import SubstringSearchEngine
     from edt.search.keyword import KeywordSearchEngine
+    from edt.search.tfidf import TfidfSearchEngine
 
     return {
         "keyword": KeywordSearchEngine(),
-        "tfidf": SubstringSearchEngine("tfidf", "TF-IDF (zaślepka)"),
+        "tfidf": TfidfSearchEngine(),
         "semantic": SubstringSearchEngine("semantic", "Semantyczne (zaślepka)"),
     }
 

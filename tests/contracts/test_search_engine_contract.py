@@ -11,11 +11,12 @@ import pytest
 from edt.interfaces import SearchEngine
 from edt.search import SubstringSearchEngine
 from edt.search.keyword import KeywordSearchEngine
+from edt.search.tfidf import TfidfSearchEngine
 
 ENGINE_FACTORIES = [
     pytest.param(lambda: SubstringSearchEngine("stub", "Zaślepka"), id="stub"),
     pytest.param(KeywordSearchEngine, id="keyword"),
-    # pytest.param(lambda: TfidfSearchEngine(), id="tfidf"),
+    pytest.param(TfidfSearchEngine, id="tfidf"),
     # pytest.param(lambda: SemanticSearchEngine(), id="semantic", marks=pytest.mark.slow),
 ]
 
