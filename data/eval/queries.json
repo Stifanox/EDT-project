@@ -1,0 +1,65 @@
+{
+  "documents": [
+    "en_01_electric_vehicles_europe.txt",
+    "en_02_paris_agreement.txt",
+    "en_03_ai_healthcare.txt",
+    "en_04_marie_curie.txt",
+    "pl_01_samochody_elektryczne.txt",
+    "pl_02_sklodowska_curie.txt",
+    "pl_03_powodz_1997.txt",
+    "pl_04_ai_w_medycynie.txt",
+    "pl_05_uniwersytet_jagiellonski.txt",
+    "pl_06_transport_miejski.txt"
+  ],
+  "queries": [
+    {"language": "pl", "query": "samochody elektryczne", "relevant": [
+      "pl_01_samochody_elektryczne.txt", "en_01_electric_vehicles_europe.txt"
+    ]},
+    {"language": "pl", "query": "pojazdy na prąd", "relevant": [
+      "pl_01_samochody_elektryczne.txt", "pl_06_transport_miejski.txt",
+      "en_01_electric_vehicles_europe.txt"
+    ]},
+    {"language": "pl", "query": "infrastruktura ładowania i zasięg baterii", "relevant": [
+      "pl_01_samochody_elektryczne.txt", "en_01_electric_vehicles_europe.txt"
+    ]},
+    {"language": "pl", "query": "nagroda Nobla promieniotwórczość", "relevant": [
+      "pl_02_sklodowska_curie.txt", "en_04_marie_curie.txt"
+    ]},
+    {"language": "pl", "query": "fala powodziowa Odra 1997", "relevant": [
+      "pl_03_powodz_1997.txt"
+    ]},
+    {"language": "pl", "query": "sztuczna inteligencja w diagnostyce medycznej", "relevant": [
+      "pl_04_ai_w_medycynie.txt", "en_03_ai_healthcare.txt"
+    ]},
+    {"language": "pl", "query": "\"Uniwersytet Jagielloński\"", "relevant": [
+      "pl_05_uniwersytet_jagiellonski.txt"
+    ]},
+    {"language": "pl", "query": "autobusy bezemisyjne i hulajnogi", "relevant": [
+      "pl_06_transport_miejski.txt"
+    ]},
+    {"language": "en", "query": "battery electric car adoption in Europe", "relevant": [
+      "en_01_electric_vehicles_europe.txt", "pl_01_samochody_elektryczne.txt"
+    ]},
+    {"language": "en", "query": "\"Paris Agreement\"", "relevant": [
+      "en_02_paris_agreement.txt"
+    ]},
+    {"language": "en", "query": "deep learning for medical image diagnosis", "relevant": [
+      "en_03_ai_healthcare.txt", "pl_04_ai_w_medycynie.txt"
+    ]},
+    {"language": "en", "query": "Nobel radioactivity", "relevant": [
+      "en_04_marie_curie.txt", "pl_02_sklodowska_curie.txt"
+    ]},
+    {"language": "en", "query": "\"mobile X-ray units\"", "relevant": [
+      "en_04_marie_curie.txt", "pl_02_sklodowska_curie.txt"
+    ]},
+    {"language": "en", "query": "Copernicus studied in Krakow", "relevant": [
+      "pl_05_uniwersytet_jagiellonski.txt"
+    ]},
+    {"language": "en", "query": "flood of the Oder river", "relevant": [
+      "pl_03_powodz_1997.txt"
+    ]},
+    {"language": "en", "query": "electric buses and shared scooters", "relevant": [
+      "pl_06_transport_miejski.txt"
+    ]}
+  ]
+}
