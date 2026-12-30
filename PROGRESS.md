@@ -12,7 +12,7 @@
 | Osoba | Zakres | Etapy ukończone |
 |-------|--------|-----------------|
 | O1 | Fundament, dokumenty, widoki Baza/Dokument | 1 / 7 |
-| O2 | Wyszukiwanie i porównanie rankingów | 4 / 7 |
+| O2 | Wyszukiwanie i porównanie rankingów | 5 / 7 |
 | O3 | NER, encje, statystyki | 0 / 6 |
 | Wszyscy | Integracja, raport | 0 / 2 |
 
@@ -46,7 +46,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | [S2](docs/tasks/S2.md) | Wyszukiwanie słowami kluczowymi (frazy, AND/OR, BM25) | ✅ DONE | 7/7 | !S1 | 2026-12-30 |
 | [S3](docs/tasks/S3.md) | Wyszukiwanie TF-IDF (cosine) | ✅ DONE | 6/6 | !S1 | 2026-12-30 |
 | [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | ✅ DONE | 7/7 | !P0 | 2026-12-30 |
-| [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ⬜ TODO | 0/6 | !P0, ~S2, ~S3, ~S4 | |
+| [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ✅ DONE | 6/6 | !P0, ~S2, ~S3, ~S4 | 2026-12-30 |
 | [S6](docs/tasks/S6.md) | Widok „Wyszukiwarka” (obok siebie, filtr encji) | ⬜ TODO | 0/8 | !S5, ~N2 | |
 | [S7](docs/tasks/S7.md) | (opcjonalnie) Ewaluacja: zapytania testowe, P@k, nDCG | ⬜ TODO | 0/4 | ~S2, ~S3, ~S4 | |
 
