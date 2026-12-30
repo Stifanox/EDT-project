@@ -12,7 +12,7 @@
 | Osoba | Zakres | Etapy ukończone |
 |-------|--------|-----------------|
 | O1 | Fundament, dokumenty, widoki Baza/Dokument | 1 / 7 |
-| O2 | Wyszukiwanie i porównanie rankingów | 6 / 7 |
+| O2 | Wyszukiwanie i porównanie rankingów | 7 / 7 ✅ |
 | O3 | NER, encje, statystyki | 0 / 6 |
 | Wszyscy | Integracja, raport | 0 / 2 |
 
@@ -48,7 +48,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | ✅ DONE | 7/7 | !P0 | 2026-12-30 |
 | [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ✅ DONE | 6/6 | !P0, ~S2, ~S3, ~S4 | 2026-12-30 |
 | [S6](docs/tasks/S6.md) | Widok „Wyszukiwarka” (obok siebie, filtr encji) | ✅ DONE | 8/8 | !S5, ~N2 | 2026-12-30 |
-| [S7](docs/tasks/S7.md) | (opcjonalnie) Ewaluacja: zapytania testowe, P@k, nDCG | ⬜ TODO | 0/4 | ~S2, ~S3, ~S4 | |
+| [S7](docs/tasks/S7.md) | (opcjonalnie) Ewaluacja: zapytania testowe, P@k, nDCG | ✅ DONE | 4/4 | ~S2, ~S3, ~S4 | 2026-12-30 |
 
 ## O3 – NER i statystyki (właściciel: O3)
 
