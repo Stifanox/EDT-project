@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+from pathlib import Path
 
 import pytest
 
@@ -11,6 +12,22 @@ os.environ.setdefault("EDT_LOAD_SAMPLES", "0")  # testy nie wczytują korpusu sa
 from edt.models import Document, SourceType, compute_hash  # noqa: E402
 from edt.sample_data import iter_sample_files  # noqa: E402
 from edt.textproc import detect_language, normalize_text  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def isolate_semantic_search(
+    request: pytest.FixtureRequest, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    """Izoluj cache, a w szybkich testach fasady i GUI użyj enkodera bez modelu."""
+    monkeypatch.setattr("edt.config.CACHE_DIR", tmp_path / "cache")
+    if request.node.get_closest_marker("slow") is not None:
+        return
+
+    class OfflineEncoder:
+        def encode(self, texts: list[str], *, normalize_embeddings: bool) -> list[list[float]]:
+            return [[1.0] for _ in texts]
+
+    monkeypatch.setattr("edt.search.semantic._load_encoder", lambda _: OfflineEncoder())
 
 
 def make_doc(doc_id: str, text: str, name: str | None = None) -> Document:

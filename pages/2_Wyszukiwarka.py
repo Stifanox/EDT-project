@@ -2,6 +2,7 @@
 
 import streamlit as st
 
+from edt.search.semantic import SemanticSearchError
 from edt.ui import nav
 from edt.ui.components import snippet_html
 from edt.ui.state import get_services
@@ -14,11 +15,15 @@ st.info("Szkielet z P0 – porównanie rankingów i filtr encji w etapach **S5/S
 
 query = st.text_input("Zapytanie", placeholder="np. samochody elektryczne")
 if query:
-    results = services.search_all(query)
-    cols = st.columns(len(results))
-    for col, (name, items) in zip(cols, results.items(), strict=False):
+    cols = st.columns(len(services.engines))
+    for col, (name, engine) in zip(cols, services.engines.items(), strict=True):
         with col:
-            st.subheader(services.engines[name].label)
+            st.subheader(engine.label)
+            try:
+                items = services.search(name, query)
+            except SemanticSearchError as exc:
+                st.warning(str(exc))
+                continue
             if not items:
                 st.caption("Brak wyników")
             for r in items:

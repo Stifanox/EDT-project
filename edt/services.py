@@ -35,14 +35,14 @@ def _make_repository() -> DocumentRepository:  # O1
 
 def _make_engines() -> dict[str, SearchEngine]:  # O2
     # Kolejność w słowniku odpowiada kolejności kolumn w GUI.
-    from edt.search import SubstringSearchEngine
     from edt.search.keyword import KeywordSearchEngine
+    from edt.search.semantic import SemanticSearchEngine
     from edt.search.tfidf import TfidfSearchEngine
 
     return {
         "keyword": KeywordSearchEngine(),
         "tfidf": TfidfSearchEngine(),
-        "semantic": SubstringSearchEngine("semantic", "Semantyczne (zaślepka)"),
+        "semantic": SemanticSearchEngine(),
     }
 
 
