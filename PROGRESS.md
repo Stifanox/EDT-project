@@ -12,7 +12,7 @@
 | Osoba | Zakres | Etapy ukończone |
 |-------|--------|-----------------|
 | O1 | Fundament, dokumenty, widoki Baza/Dokument | 1 / 7 |
-| O2 | Wyszukiwanie i porównanie rankingów | 1 / 7 |
+| O2 | Wyszukiwanie i porównanie rankingów | 2 / 7 |
 | O3 | NER, encje, statystyki | 0 / 6 |
 | Wszyscy | Integracja, raport | 0 / 2 |
 
@@ -43,7 +43,7 @@ pracują równolegle. Kolejność wewnątrz sekcji jest zalecana. Szczegóły: [
 | ID | Etap | Status | Postęp | Zależności | Uwagi |
 |----|------|--------|--------|------------|-------|
 | [S1](docs/tasks/S1.md) | Analizator tekstu do wyszukiwania (lematyzacja pl/en, stop-słowa) | ✅ DONE | 5/5 | !P0 | 2026-12-30 |
-| [S2](docs/tasks/S2.md) | Wyszukiwanie słowami kluczowymi (frazy, AND/OR, BM25) | ⬜ TODO | 0/7 | !S1 | |
+| [S2](docs/tasks/S2.md) | Wyszukiwanie słowami kluczowymi (frazy, AND/OR, BM25) | ✅ DONE | 7/7 | !S1 | 2026-12-30 |
 | [S3](docs/tasks/S3.md) | Wyszukiwanie TF-IDF (cosine) | ⬜ TODO | 0/6 | !S1 | |
 | [S4](docs/tasks/S4.md) | Wyszukiwanie semantyczne (embeddingi, chunking, cache) | ⬜ TODO | 0/7 | !P0 | |
 | [S5](docs/tasks/S5.md) | Porównanie rankingów (metryki, różnice pozycji) | ⬜ TODO | 0/6 | !P0, ~S2, ~S3, ~S4 | |

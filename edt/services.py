@@ -34,12 +34,12 @@ def _make_repository() -> DocumentRepository:  # O1
 
 
 def _make_engines() -> dict[str, SearchEngine]:  # O2
-    # TODO(S2/S3/S4): podmień zaślepki na KeywordSearchEngine / TfidfSearchEngine /
-    # SemanticSearchEngine. Kolejność w słowniku = kolejność kolumn w GUI.
+    # Kolejność w słowniku odpowiada kolejności kolumn w GUI.
     from edt.search import SubstringSearchEngine
+    from edt.search.keyword import KeywordSearchEngine
 
     return {
-        "keyword": SubstringSearchEngine("keyword", "Słowa kluczowe (zaślepka)"),
+        "keyword": KeywordSearchEngine(),
         "tfidf": SubstringSearchEngine("tfidf", "TF-IDF (zaślepka)"),
         "semantic": SubstringSearchEngine("semantic", "Semantyczne (zaślepka)"),
     }
